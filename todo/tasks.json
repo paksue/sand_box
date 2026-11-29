@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T17:28:26.394Z",
+  "updatedAt": "2026-11-29T17:28:45.120Z",
   "tasks": [
     {
       "id": "1785674520215-c5f715dda729b8",
@@ -58,12 +58,12 @@
       "id": "1785674520215-fc9e803b94d5c",
       "title": "Fix Ubuntu",
       "details": "",
-      "done": false,
+      "done": true,
       "deleted": false,
       "order": 5,
       "createdAt": "2026-08-02T20:30:27.237Z",
       "contentUpdatedAt": "2026-08-02T20:30:27.237Z",
-      "doneUpdatedAt": "2026-08-02T20:30:27.237Z",
+      "doneUpdatedAt": "2026-11-29T17:28:34.029Z",
       "orderUpdatedAt": "2026-09-12T13:01:47.017Z",
       "deletedUpdatedAt": "2026-08-02T21:10:00.000Z"
     },
