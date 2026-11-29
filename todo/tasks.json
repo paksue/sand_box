@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T04:43:46.078Z",
+  "updatedAt": "2026-11-29T17:28:26.394Z",
   "tasks": [
     {
       "id": "1785674520215-c5f715dda729b8",
@@ -819,6 +819,19 @@
       "contentUpdatedAt": "2026-11-21T14:19:06.249Z",
       "doneUpdatedAt": "2026-11-21T14:19:06.249Z",
       "orderUpdatedAt": "2026-11-21T14:19:06.249Z",
+      "deletedUpdatedAt": ""
+    },
+    {
+      "id": "a27dc0a3-57cf-4641-ab86-b2f8067164e7",
+      "title": "Time on screen so less screen time",
+      "details": "",
+      "done": false,
+      "deleted": false,
+      "order": 53,
+      "createdAt": "2026-11-29T17:28:17.534Z",
+      "contentUpdatedAt": "2026-11-29T17:28:17.534Z",
+      "doneUpdatedAt": "2026-11-29T17:28:17.534Z",
+      "orderUpdatedAt": "2026-11-29T17:28:17.534Z",
       "deletedUpdatedAt": ""
     }
   ]
