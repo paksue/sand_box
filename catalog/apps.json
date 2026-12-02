@@ -328,6 +328,23 @@
       "updatedAt": "2026-11-12T11:18:08-05:00"
     },
     {
+      "id": "heart-disease-genetics",
+      "title": "Heart Disease Genetics",
+      "description": "New SandBox app. Add a description in catalog/project-metadata.json.",
+      "category": "other",
+      "tags": [
+        "new"
+      ],
+      "glyph": "✳",
+      "theme": "slate",
+      "featured": false,
+      "url": "https://paksue.github.io/sand_box/heart-disease-genetics/",
+      "source": "https://github.com/paksue/sand_box/tree/main/heart-disease-genetics",
+      "kind": "app",
+      "variants": [],
+      "updatedAt": "2026-12-01T22:26:34-05:00"
+    },
+    {
       "id": "human-nature-lab",
       "title": "Human Nature Lab",
       "description": "Explore the ideas and forces shaping human behavior.",
