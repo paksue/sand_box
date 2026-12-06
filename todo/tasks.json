@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-01T13:09:57.827Z",
+  "updatedAt": "2026-12-06T14:06:17.991Z",
   "tasks": [
     {
       "id": "1785674520215-c5f715dda729b8",
@@ -382,12 +382,12 @@
     {
       "id": "e69efc34-9da0-4cc6-aab4-a25f38c29b29",
       "title": "Find doctors family and foot",
-      "details": "",
+      "details": "Now",
       "done": false,
       "deleted": false,
       "order": 0,
       "createdAt": "2026-08-18T11:06:51.574Z",
-      "contentUpdatedAt": "2026-08-18T11:06:51.574Z",
+      "contentUpdatedAt": "2026-12-06T14:06:13.087Z",
       "doneUpdatedAt": "2026-08-18T11:06:51.574Z",
       "orderUpdatedAt": "2026-09-12T13:01:47.017Z",
       "deletedUpdatedAt": ""
@@ -811,12 +811,12 @@
     {
       "id": "2f8457a0-479d-4046-b196-59652ecc6055",
       "title": "Review PSAT, tutor, practice",
-      "details": "",
+      "details": "Buy books",
       "done": false,
       "deleted": false,
       "order": 52,
       "createdAt": "2026-11-21T14:19:06.249Z",
-      "contentUpdatedAt": "2026-11-21T14:19:06.249Z",
+      "contentUpdatedAt": "2026-12-06T14:04:59.170Z",
       "doneUpdatedAt": "2026-11-21T14:19:06.249Z",
       "orderUpdatedAt": "2026-11-21T14:19:06.249Z",
       "deletedUpdatedAt": ""
