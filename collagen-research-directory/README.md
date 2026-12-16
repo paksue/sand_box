@@ -2,33 +2,169 @@
 
 [Open the searchable HTML directory](./index.html)
 
-Research snapshot: December 15, 2026 • v1.0. This directory covers the hypothesis that oral collagen (including Vital Proteins and other formulations) could contribute to clicking, snapping, tendon thickening, stiffness, pain or inflammatory reactions. Formulations differ; product identity is not verified for all reports. Inclusion is not proof of causation. Patient reports are self-selected, frequently incomplete, and can overlap across forums or retailer reviews. Search leads are generated navigation links, not reports found. No reliable incidence or confirmed whole-body clicking syndrome was established.
+Research snapshot: December 16, 2026 • v1.1. This directory collects any publicly reported negative health experience following oral collagen or collagen-peptide use (not just joint or tendon symptoms), alongside studies, safety databases, food-versus-hydrolysate research, sports comparisons and counterexamples. Inclusion does not establish an adverse reaction, diagnosis, mechanism or causal relationship. Distinguish suspect products from concomitant products, multi-ingredient supplements from single-ingredient powders, and symptoms preceding use from symptoms beginning during exposure. Reports are self-selected, incomplete and may overlap. Counts are unique link entries, not unique people, independent adverse events or incidence estimates.
 
-## Start here
+## December 16 update
 
-Top leads: QVC’s Vital Proteins-specific knee pain reports; Mayo Clinic Connect’s PMR discussion with reported recurrence; Reddit joint-stiffness and type II discussions; WebMD’s November 2021 generalized-pain report; the Osavi report of clicking (but eventual improvement); and the 2025 Nulty/Phelan/Erskine trial demonstrating patellar tendon adaptation with exercise. The actual widespread clicking hypothesis remains unproven. Existing RCTs generally do not show a clear overall increase in adverse events; they were not designed to exclude a rare, product-specific, long-term clicking pattern. Mechanical tendon stiffness is not the same as subjective tightness. Do not deliberately rechallenge a suspected allergic/inflammatory reaction. Arrange medical evaluation for persistent widespread stiffness, recurrent swelling or weakness; throat swelling/breathing difficulty requires emergency care.
+New on December 16: the exact-name openFDA query for Vital Proteins Collagen Peptides returned five records, four listing the product as suspect; one 2019 report includes muscle spasms, muscle weakness, myalgia, pain, peripheral neuropathy, paresthesia, headache and GI symptoms. These are unverified reports, not established causation. A third-party CAERS index lists 303 reports naming collagen-containing suspect product names (including blends) through June 2026. New consumer reports span muscles, joints, skin, GI, cognition, mood, allergy and other complaints. A 2024 skin-health trial reports 43 adverse events across 19 subjects, with no clear treatment-arm breakdown in the safety table. A 2019 Japanese cooked-fish versus hydrolysate study measured differing peptide exposures at equal collagen quantities; this does not establish a safety or clinical-effect difference. No confirmed generalized joint-clicking syndrome has been established. Mechanical tendon stiffness is not synonymous with clinical tightness. Do not deliberately rechallenge suspected allergy. Persistent pain, weakness, swelling or widespread stiffness warrants medical evaluation; severe swelling, breathing difficulty or faintness requires emergency care.
 
 ## Coverage
 
-132 unique link entries; 81 located sources or directory/query links, 51 generated search leads. Counts are links, not patients or individual adverse events.
+298 unique link entries; 170 located source, comparison, directory or data links, 128 generated discovery searches. 166 additions in this update. Counts are links, not patients or individual adverse events.
 
-- Adverse reports: 16
-- Other complaints: 5
-- Counterevidence: 8
-- Research: 17
-- Clinical context: 8
-- Safety reference: 6
-- Reporting & surveillance: 5
-- Review directories: 16
-- Search leads: 51
+- Adverse reports: 43
+- Other complaints: 7
+- Sports comparisons: 15
+- Counterevidence: 11
+- Research: 33
+- Clinical context: 14
+- Safety reference: 10
+- Reporting & surveillance: 16
+- Review directories: 21
+- Search leads: 128
 
 ## Method and limitations
 
-Sources were located via public web searches using brand names, collagen forms, symptom terms, stop/restart wording, forum and retail domains; publicly retrievable excerpts were inspected. Some earlier chat sources are included. Retail indexes were not exhaustively scraped; Amazon direct reviews and the exact FDA product query were not retrievable. Some sites may require sign-in, have changing review order or syndicate comments. Direct search leads do not establish that any adverse report exists there. Links point to pages, not a verified count of individuals. Research relevance is triage priority, not evidence certainty.
+Searches included brand names, oral collagen forms and broad negative health symptoms, individual forum/retail/social domains, FDA records and medical literature. 63 sports and supplementation communities were searched; new repeatable discovery queries are provided. The direct index for Amazon, TikTok and Facebook was restricted; X/Twitter, Instagram, Threads, YouTube comments and several retailer indexes were only partially accessible. A failed or empty query does not show a community has no adverse reports. Canada Vigilance is linked, not fully extracted. The broader FDA exact-name and brand-specific queries are snapshots; not every row in the 303-report third-party aggregate was abstracted. Reports are de-identified in summaries; no private medical history, personal contact details, screen names, or user-specific tracking data are included. Product names and public professional references are retained. Links may expose their original sites’ public content; do not duplicate syndicated reviews. Relevance describes research priority, not evidence certainty. Generated search links are not located case reports.
 
 ## Detailed directory
 
 ### Adverse reports
+
+**C133. [Reddit Biohackers — reduced flexibility](https://www.reddit.com/r/Biohackers/comments/1544k0b)**
+- Product: Collagen peptides; brand unspecified | Date: 2023-07 | Relevance: High | Added: 2026-12-16
+- Finding: Poster reports muscle tightness and worse flexibility at high doses (clarified as 40–60 g) on more than one occasion, improving when dose decreased. Underlying rheumatoid arthritis is a confounder. Self-report only.
+- Tags: Muscle tightness; flexibility; dose; dechallenge
+
+**C134. [Reddit floxies — tendon flare during collagen use](https://www.reddit.com/r/floxies/comments/1prkq1a/flare_up_after_high_dose_of_collagen/)**
+- Product: Organic collagen; unspecified | Date: 2025-12 | Relevance: High | Added: 2026-12-16
+- Finding: Poster reports recurrence of tendon tightness after two days of 5–10 g collagen. Pre-existing fluoroquinolone-associated tendon problems; no causality or subsequent outcome confirmed.
+- Tags: Tendon stiffness; pre-existing injury
+
+**C135. [Reddit armwrestling — climber's experience](https://www.reddit.com/r/armwrestling/comments/1jkbhnf)**
+- Product: Collagen; unspecified | Date: 2025-03 | Relevance: Medium | Added: 2026-12-16
+- Finding: Climber describes skin rigidity, altered sensation and dermatitis during prolonged supplementation; less rigid skin and better sensation after stopping. Also perceived some benefit for climbing-related tightness during use. Mixed experience, not a diagnosed reaction.
+- Tags: Skin tension; sensation; climbing; mixed outcome
+
+**C136. [Reddit Supplements — collagen causing joint pain](https://www.reddit.com/r/Supplements/comments/1l6ormw/collagen_causing_joint_pain/)**
+- Product: Bovine powder | Date: 2025-06 | Relevance: High | Added: 2026-12-16
+- Finding: Poster describes new aching in both knees after five days. Stopped; later outcome unknown. Other allergy history reported.
+- Tags: Bilateral knee pain; short exposure
+
+**C137. [Reddit workout — skin breakouts](https://www.reddit.com/r/workout/comments/1ak979i)**
+- Product: Collagen; unspecified | Date: 2024-02 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster describes facial and body breakouts after starting collagen and stops use. Other reports are anecdotes; not proof of allergy.
+- Tags: Skin; acne; gym
+
+**C138. [Reddit Supplements — mood disturbances](https://www.reddit.com/r/Supplements/comments/1nguzji/collagen_peptides_gave_me_insane_depression/)**
+- Product: Collagen peptides; brand unspecified | Date: 2025-09 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster reports marked mood changes during consumption and improvement within several days of stopping. Reports sensitivity to multiple supplements; no diagnosis or causality established.
+- Tags: Mood; depression; discontinuation
+
+**C139. [Reddit Supplements — anxiety and cramps](https://www.reddit.com/r/Supplements/comments/11m1xgc/is_this_coincidence_or_does_collagen_really_cause/)**
+- Product: Multiple collagen products; unspecified | Date: 2023–2026 | Relevance: Medium | Added: 2026-12-16
+- Finding: Thread includes a user describing anxiety, mood changes, muscle cramps and bloating, with improvement after stopping. No verification; other contributors possible.
+- Tags: Anxiety; cramps; digestion
+
+**C140. [Reddit Supplements — bloating](https://www.reddit.com/r/Supplements/comments/1rzw19x/collagen_and_bloating/)**
+- Product: Vital Proteins | Date: 2026-03 | Relevance: Medium | Added: 2026-12-16
+- Finding: Regular exerciser reports abdominal fullness and firmness during long-term use and improvement after stopping; no apparent joint change after three weeks.
+- Tags: Bloating; exercise; dechallenge
+
+**C141. [Reddit Supplements — gastrointestinal sensitivities](https://www.reddit.com/r/Supplements/comments/1hy6f5t)**
+- Product: Ancient Nutrition Multi-Collagen Protein; Vital Proteins comparator | Date: 2025-01 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster reports diarrhea and cystic breakouts during a second tub of a multi-collagen product; previously tolerated Vital Proteins. Multi-ingredient formulation and temporal association only.
+- Tags: Diarrhea; acne; mixed products
+
+**C142. [Reddit Supplements — Vital Proteins bloating](https://www.reddit.com/r/Supplements/comments/1e9j89k)**
+- Product: Vital Proteins | Date: 2024-07 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster asks about bloating after recently starting collagen. Outcome unclear.
+- Tags: Bloating
+
+**C143. [Reddit SIBO — collagen and stomach pain](https://www.reddit.com/r/SIBO/comments/kcndf1/confused_about_collagen_peptides/)**
+- Product: Vital Nutrients and other products | Date: 2020-12 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster describes abdominal pain, nausea, bloating and cramping during use. Pre-existing GI issues create alternative explanations.
+- Tags: GI; nausea; cramps
+
+**C144. [Reddit Perimenopause — cognitive symptoms](https://www.reddit.com/r/Perimenopause/comments/1t4oomg/supplements_collagen/)**
+- Product: Vital Proteins | Date: 2026-05 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster reports noticeable reduction in brain fog after stopping daily powder. Not clinically confirmed; other causes possible.
+- Tags: Brain fog; cognition; dechallenge
+
+**C145. [Reddit migraine — headache trigger discussion](https://www.reddit.com/r/migraine/comments/x3mp11)**
+- Product: Collagen supplement | Date: 2022-09 | Relevance: Medium | Added: 2026-12-16
+- Finding: Thread includes reports of headaches or migraines during use and improvement after stopping. Underlying migraine is an alternative explanation.
+- Tags: Headache; migraine
+
+**C146. [Reddit insomnia — sleep changes](https://www.reddit.com/r/insomnia/comments/12jn2zo)**
+- Product: Collagen supplement | Date: 2023-04 | Relevance: Low | Added: 2026-12-16
+- Finding: Poster discusses changes to sleep during supplement use; sleep difficulty persisted after a week off. Mixed exposures and outcome; causal link unclear.
+- Tags: Insomnia; persistent symptoms
+
+**C147. [Reddit BloodPressure — dizziness and lower BP](https://www.reddit.com/r/bloodpressure/comments/1jfoohl/collagen_protein_powder_lowered_bp_anyone_else/)**
+- Product: Collagen protein powder | Date: 2025-03 | Relevance: Medium | Added: 2026-12-16
+- Finding: Thread participants suspect lower blood pressure and dizziness; improvement after stopping reported in comments. Baseline low BP and other causes important.
+- Tags: Dizziness; blood pressure
+
+**C148. [Reddit Anxiety — anxiety after collagen](https://www.reddit.com/r/Anxiety/comments/1nxqxsx)**
+- Product: Collagen; unspecified | Date: 2025-10 | Relevance: Low | Added: 2026-12-16
+- Finding: Poster asks about anxiety after collagen; later notes persistent symptoms after three weeks off and considers another cause.
+- Tags: Anxiety; symptoms persisted
+
+**C149. [Reddit AskWomenOver30 — acne](https://www.reddit.com/r/AskWomenOver30/comments/15aq42v)**
+- Product: Vital Proteins and others | Date: 2023-07 | Relevance: Medium | Added: 2026-12-16
+- Finding: Thread includes a person reporting severe breakouts during use and return to baseline after stopping. Self-reported.
+- Tags: Acne; dechallenge
+
+**C150. [Reddit FoodAllergies — hives](https://www.reddit.com/r/FoodAllergies/comments/1cu78p9)**
+- Product: Liquid collagen; unspecified | Date: 2024-05 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster reports widespread hives after several days, resolving after stopping. A later reaction to another supplement complicates attribution.
+- Tags: Hives; possible hypersensitivity
+
+**C151. [Reddit 45PlusSkincare — suspected skin reaction](https://www.reddit.com/r/45PlusSkincare/comments/1ed0ry8/has_anyone_had_a_bad_reaction_to_collagen/)**
+- Product: Bovine collagen; unspecified | Date: 2024–2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Comments report widespread rash and breakouts; one reports improvement after discontinuation. No allergy diagnosis verified.
+- Tags: Rash; breakouts; dechallenge
+
+**C152. [Trustpilot — unflavored Vital Proteins stomach upset](https://www.trustpilot.com/review/vitalproteins.com?page=4)**
+- Product: Vital Proteins unflavored | Date: 2022-11 | Relevance: Medium | Added: 2026-12-16
+- Finding: Review describes daily nausea, bloating and diarrhea resolving after stopping, despite perceived benefits. Retail feedback is not a clinical record.
+- Tags: Nausea; diarrhea; bloating; dechallenge
+
+**C153. [WebMD collagen peptides — gastrointestinal review](https://reviews.webmd.com/vitamins-supplements/ingredientreview-1606-collagen-peptides?conditionid=1442)**
+- Product: Collagen powder; unspecified | Date: 2023-10 | Relevance: Medium | Added: 2026-12-16
+- Finding: Reviewer reports constipation, abdominal discomfort and nausea prompting discontinuation despite perceived hair and nail benefits.
+- Tags: Constipation; nausea; abdominal pain
+
+**C154. [WebMD collagen peptides — reflux and back pain review](https://reviews.webmd.com/vitamins-supplements/ingredientreview-1606-collagen-peptides?conditionid=2560)**
+- Product: Collagen hydrolysate; unspecified | Date: 2021-07 | Relevance: Medium | Added: 2026-12-16
+- Finding: Reviewer reports reflux and back discomfort after three days; questions product authenticity. Outcome unknown.
+- Tags: Reflux; back pain
+
+**C155. [Target — collagen complex review](https://www.target.com/p/-/A-1002316958)**
+- Product: BioSchwartz multi-collagen complex | Date: 2026-06 | Relevance: Medium | Added: 2026-12-16
+- Finding: Verified-purchase reviewer describes recurrent stomach upset after taking the capsules with or without food. Combination product.
+- Tags: Stomach upset; retail
+
+**C156. [Mayo Clinic Connect — collagen and loose stools](https://connect.mayoclinic.org/discussion/hypothyroidism-after-breast-cancer/?pg=1)**
+- Product: Collagen; unspecified | Date: Thread | Relevance: Medium | Added: 2026-12-16
+- Finding: Participant describes reducing dose because of loose stools; not a Mayo clinical finding.
+- Tags: Loose stools
+
+**C157. [Mayo Clinic Connect — supplements discussion](https://connect.mayoclinic.org/discussion/what-does-everyone-take-for-cacium-supplement/?pg=6)**
+- Product: Collagen; unspecified | Date: Thread | Relevance: Low | Added: 2026-12-16
+- Finding: Participant advises caution and reports a bowel change after two days of collagen use. Brief context; exact effects uncertain.
+- Tags: GI; bowel change
+
+**C158. [Mumsnet — supplements and nausea](https://www.mumsnet.com/talk/am_i_being_unreasonable/5513559-to-ask-if-you-take-any-supplements-and-if-so-what-difference-have-they-made?flipped=1&page=3)**
+- Product: Nutrition Geeks collagen powder | Date: 2026 | Relevance: Low | Added: 2026-12-16
+- Finding: A participant reports feeling sick after drinking a recently started collagen powder.
+- Tags: Nausea
+
+**C221. [Reddit Menopause — anxiety discussion](https://www.reddit.com/r/Menopause/comments/1s0rr50/collagen_supplements_and_anxiety/)**
+- Product: Collagen peptides | Date: 2026-03 | Relevance: Medium | Added: 2026-12-16
+- Finding: Participants describe anxiety and panic symptoms during collagen consumption, including an exerciser with a bodybuilding diet; unverified anecdotes, alternative causes possible.
+- Tags: Anxiety; mood; gym
 
 **C001. [QVC Community — Attn: Collagen Users, page 2](https://community.qvc.com/t5/Beauty/Attn-Collagen-Users/td-p/8319172/page/2)**
 - Product: Vital Proteins; other brands | Date: 2024-02 | Relevance: High
@@ -112,6 +248,16 @@ Sources were located via public web searches using brand names, collagen forms, 
 
 ### Other complaints
 
+**C159. [Reddit Lyme — joint clicking during ongoing supplementation](https://www.reddit.com/r/Lyme/comments/1swbr9p/collagen_support/)**
+- Product: Collagen peptides and hyaluronic acid | Date: 2026-04 | Relevance: Medium | Added: 2026-12-16
+- Finding: Poster describes worsening hip/shoulder joint noises while taking collagen, but had clicking before illness and wants collagen support. Not an attribution to collagen.
+- Tags: Clicking; pre-existing symptoms; exposure unclear
+
+**C160. [Vitacost — hydrolyzed collagen plus other ingredients](https://www.vitacost.com/products/california-gold-nutrition-hydrolyzed-collagen-peptides-with-turmeric-mct-and-ginger-14-1-oz-400-g-101053)**
+- Product: California Gold Nutrition with turmeric, MCT and ginger | Date: Review page | Relevance: Low | Added: 2026-12-16
+- Finding: Review page includes digestive tolerability complaints; syndicated from iHerb. Do not double-count syndicated reviews or attribute to collagen alone.
+- Tags: GI; multi-ingredient
+
 **C017. [Mayo Clinic Connect — Is collagen really good for joints and bone pain?](https://connect.mayoclinic.org/discussion/joints-and-bones-pain/)**
 - Product: Fish collagen; unclear | Date: 2024–2026 | Relevance: Low
 - Finding: Participants describe concerning reactions, including breathing difficulty after fish collagen. Not a specific whole-body joint-clicking example.
@@ -137,7 +283,99 @@ Sources were located via public web searches using brand names, collagen forms, 
 - Finding: Additional view of the same patient review database; use keyword search rather than treating duplicated reviews as new cases.
 - Tags: Mixed
 
+### Sports comparisons
+
+**C161. [Reddit BodyweightFitness — gym return and joint noises](https://www.reddit.com/r/bodyweightfitness/comments/yfvwab/joints_crackingpopping_how_to_fix_this/)**
+- Product: No collagen relationship established | Date: 2022-10 | Relevance: High | Added: 2026-12-16
+- Finding: Gym return followed by wrist, elbow, shoulder, upper-back and knee noises; not attributed to collagen. Similar-symptom comparison only.
+- Tags: Clicking; gym; alternative explanations
+
+**C162. [T Nation — tendon and joint discussion](https://t-nation.com/t/tendon-ligament-joint-health-collagen-bone-broth/253117)**
+- Product: Collagen considered as remedy | Date: 2019 | Relevance: High | Added: 2026-12-16
+- Finding: Weightlifting participant describes widespread painless snapping/cracking, especially mornings. Symptoms preceded interest in collagen.
+- Tags: Joint noises; pre-existing symptoms
+
+**C163. [LetsRun — masters runner stiffness](https://www.letsrun.com/forum/flat_read.php?thread=13610212)**
+- Product: Creatine; supplements discussed | Date: 2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Runner describes stiffness of back, hips, knees and Achilles/ankle; reports heavy legs with creatine. No collagen attribution.
+- Tags: Runner; stiffness; different supplement
+
+**C164. [EliteFitness — discomfort after heavy workouts](https://www.elitefitness.com/forum/threads/joint-pain-after-a-workouts.1510967/)**
+- Product: Collagen not established as cause | Date: 2023 | Relevance: Medium | Added: 2026-12-16
+- Finding: Lifter describes wrist and ankle/lower-leg discomfort after heavy training; supplement discussion. No direct collagen-related adverse event established.
+- Tags: Lifting; wrist; ankle
+
+**C165. [MyFitnessPal — widespread tendon pain](https://community.myfitnesspal.com/en/discussion/10275569/tendonitis-all-over-is-it-nutrition-relation)**
+- Product: Collagen not established as cause | Date: 2015 | Relevance: Medium | Added: 2026-12-16
+- Finding: Forum participant reports widespread tendon pain; discussion includes work and training context, but does not implicate collagen.
+- Tags: Tendinopathy; comparison
+
+**C166. [MyFitnessPal — collagen protein discussion](https://community.myfitnesspal.com/en/discussion/10484396/who-uses-collagen-protein)**
+- Product: Collagen and hyaluronic acid | Date: 2017 | Relevance: Low | Added: 2026-12-16
+- Finding: A wrist discomfort anecdote on this page is about hyaluronic acid, not collagen. Exclude as evidence of a collagen reaction.
+- Tags: Different ingredient; comparison
+
+**C167. [Boards.ie — hamstring tendinopathy](https://www.boards.ie/discussion/2055882928/hamstring-tendonitis)**
+- Product: Collagen discussed for recovery | Date: Thread | Relevance: Medium | Added: 2026-12-16
+- Finding: High hamstring tendinopathy discussion; not evidence that collagen caused the injury.
+- Tags: Hamstring; pre-existing
+
+**C168. [Reddit jiujitsu — joint pain and collagen](https://www.reddit.com/r/jiujitsu/comments/1p0stpo/anybody_see_benefits_in_joint_pain_from_taking/)**
+- Product: Collagen; unspecified | Date: 2025-11 | Relevance: Medium | Added: 2026-12-16
+- Finding: A poster asks about wrist pain, and a participant reports no benefit from collagen, not new symptoms from it.
+- Tags: Wrist; no benefit
+
+**C169. [Reddit veganfitness — tendon repair](https://www.reddit.com/r/veganfitness/comments/1ivl2e5)**
+- Product: Vegan collagen alternatives | Date: 2025 | Relevance: Low | Added: 2026-12-16
+- Finding: Multiple-limb tendon pain discussed alongside vegan collagen builders. Not a confirmed intake of animal collagen peptides or an adverse reaction.
+- Tags: Tendons; different product
+
+**C170. [Mountain Project — collagen experiences](https://www.mountainproject.com/forum/topic/119155445/experiences-with-collagen-supplements)**
+- Product: Various collagen supplements | Date: 2020 | Relevance: Medium | Added: 2026-12-16
+- Finding: Climbers discuss injury recovery and mixed experiences including little or no benefit; no confirmed adverse timeline identified.
+- Tags: Climbing; recovery; mixed
+
+**C171. [AnabolicMinds — repair tendons](https://anabolicminds.com/community/threads/supplement-aas-to-repair-tendons.322420/)**
+- Product: Collagen and other substances | Date: 2021 | Relevance: Medium | Added: 2026-12-16
+- Finding: Bilateral Achilles problems preceded addition of collagen. Forum discussion includes substances outside scope; not a collagen reaction.
+- Tags: Achilles; injury predates intake
+
+**C172. [Singletrack World — active adults' supplements](https://singletrackworld.com/forum/off-topic/over-50s-active-men-what-supplements-do-you-take/)**
+- Product: Various supplements | Date: 2026 | Relevance: Low | Added: 2026-12-16
+- Finding: Active adults discuss taking supplements for joint concerns. No sufficiently clear collagen-associated adverse event established.
+- Tags: Cycling; joint support
+
+**C173. [Slowtwitch — collagen pro and con](https://forum.slowtwitch.com/t/collagen-pro-and-con/822353)**
+- Product: Fish-derived collagen | Date: 2023 | Relevance: Low | Added: 2026-12-16
+- Finding: Participant reports no discernible effect on skin or joints after approximately a month; not worsening.
+- Tags: Triathlon; no benefit
+
+**C174. [Barbell Medicine — collagen research discussion](https://forum.barbellmedicine.com/t/more-collagen-protein-disappointment-new-paper/15964)**
+- Product: Collagen protein | Date: 2024 | Relevance: Low | Added: 2026-12-16
+- Finding: Training community discusses uncertainty of effectiveness and evidence. Not an adverse-event case.
+- Tags: Strength training; literature
+
+**C219. [Reddit BJJWomen — recovery tips](https://www.reddit.com/r/BJJWomen/comments/1mm8437)**
+- Product: Collagen protein; other supplements | Date: 2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Martial-arts participant discusses recovery while using collagen alongside nutrition, mobility and training strategies. No adverse timeline established.
+- Tags: BJJ; recovery; comparison
+
 ### Counterevidence
+
+**C175. [Reddit Supplements — exercise and joint pain comparison](https://www.reddit.com/r/Supplements/comments/1rwxxq7/fitness_and_joint_pain_what_helps/)**
+- Product: Creatine and supplements discussed | Date: 2026-03 | Relevance: Low | Added: 2026-12-16
+- Finding: Weightlifting-related pain and clicking reported before considering joint supplements; GI effects attributed to creatine, not collagen.
+- Tags: Comparison; clicking
+
+**C176. [Reddit Supplements — benefits during use](https://www.reddit.com/r/Supplements/comments/1icovbp/collagen_peptides_are_a_miracle_supplement_for_me/)**
+- Product: Collagen peptides | Date: 2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Participants report benefits and recurrence of aches when collagen is stopped. These are favorable self-reports, not evidence of universal safety.
+- Tags: Benefits; comparison
+
+**C220. [Reddit Biohackers — lifting and joint discomfort](https://www.reddit.com/r/Biohackers/comments/1lp0rob/heavy_lifting_no_joint_pain/)**
+- Product: Collagen; unspecified | Date: 2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Lifter reports joint discomfort and soreness predating collagen; reports improvement during supplementation. Does not establish treatment efficacy.
+- Tags: Weightlifting; joint discomfort; benefits
 
 **C022. [Reddit — Please help what can I take for joints?](https://www.reddit.com/r/Supplements/comments/1wf8v2p/please_help_what_can_i_take_for_joints/)**
 - Product: Vital Proteins | Date: 2026-09 | Relevance: Medium
@@ -180,6 +418,86 @@ Sources were located via public web searches using brand names, collagen forms, 
 - Tags: Benefit; GI complaints
 
 ### Research
+
+**C188. [CollaSel Pro — skin health RCT safety table](https://pmc.ncbi.nlm.nih.gov/articles/PMC11432272/)**
+- Product: Hydrolyzed collagen peptides; placebo comparator | Date: 2024 | Relevance: High | Added: 2026-12-16
+- Finding: Table 3 records 43 adverse events across 19 subjects; 32 classified possibly related, 11 unlikely, none classified certain/probable. Events include nausea, constipation, itching, edema, dry mouth, bloating, increased skin tension, increased menstrual bleeding, weight increase, vomiting, halitosis, dry skin, fatigue, heat, diarrhea, abdominal pain, thirst, tingling, headache, rash, drowsiness, acne, cracked nail and fullness. Safety table is not clearly separated by treatment arm, so do not use event counts as collagen-specific rates.
+- Tags: RCT; safety; dry skin; skin tension; fatigue; adverse events
+
+**C189. [Collagen hydrolysates — placebo-controlled pressure ulcer trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC6065362/)**
+- Product: Two hydrolysates vs placebo | Date: 2018 | Relevance: Medium | Added: 2026-12-16
+- Finding: Two constipation events and one diarrhea event in one hydrolysate group; two diarrhea events in another; one headache in placebo. Events resolved and did not recur on rechallenge in the study. No serious causal inference.
+- Tags: RCT; constipation; diarrhea; placebo
+
+**C190. [Oral collagen peptides — narrative review of skin properties](https://pmc.ncbi.nlm.nih.gov/articles/PMC13505773/)**
+- Product: Various collagen peptide formulations | Date: 2026 | Relevance: Medium | Added: 2026-12-16
+- Finding: Review mentions GI complaints and withdrawal in some studies and a mild facial rash that resolved following discontinuation. Some studies lacked placebo controls and formulations differed.
+- Tags: Review; adverse events; rash; gastrointestinal
+
+**C191. [Collagen supplements — Journal of Primary Health Care](https://www.publish.csiro.au/hc/pdf/HC15947)**
+- Product: Various collagen formulations | Date: 2019 | Relevance: Medium | Added: 2026-12-16
+- Finding: Clinical review lists digestive symptoms, headache, dizziness, insomnia and rash among reported adverse effects; rare liver abnormalities mentioned without establishing causality or product-specific frequency.
+- Tags: Clinical review; side effects
+
+**C192. [Fish collagen gummies — confirmed allergic reaction case](https://pubmed.ncbi.nlm.nih.gov/33178560/)**
+- Product: Fish-derived collagen | Date: 2020 | Relevance: High | Added: 2026-12-16
+- Finding: Published case with allergologic investigation and supervised oral challenge linking anaphylaxis to fish collagen in gummies. This is a specific allergen and patient, not evidence of generalized joint clicking.
+- Tags: Clinical case; food allergy; fish
+
+**C193. [Hydrolyzed fish collagen — ingestion-related anaphylaxis](https://pubmed.ncbi.nlm.nih.gov/27569115/)**
+- Product: Hydrolyzed fish collagen | Date: 2016 | Relevance: High | Added: 2026-12-16
+- Finding: Case report of anaphylaxis following ingestion of hydrolyzed fish collagen; sensitization through skin suspected.
+- Tags: Clinical case; fish; hydrolysate; allergy
+
+**C194. [Fish collagen peptide — exercise-associated reaction](https://www.jstage.jst.go.jp/article/jscia/2/2/2_317/_article/-char/en)**
+- Product: Fish collagen peptide drink | Date: 2019 | Relevance: High | Added: 2026-12-16
+- Finding: Case describes fish and a collagen beverage associated with oral allergic symptoms and exercise-related anaphylaxis. Not a chronic tendon-stiffness mechanism.
+- Tags: Clinical case; exercise; fish; allergy
+
+**C195. [Bovine collagen — oral, surgical and topical allergic reaction cases](https://pubmed.ncbi.nlm.nih.gov/8913129/)**
+- Product: Bovine collagen-derived products | Date: 1996 | Relevance: Medium | Added: 2026-12-16
+- Finding: Case reports and allergy testing demonstrate possible sensitization to bovine collagen; exposure routes differ and gelatin cross-reactivity is discussed. Not direct proof about modern oral peptide powders.
+- Tags: Clinical case; bovine; IgE
+
+**C205. [Japanese foods and plasma collagen peptides — cooked fish versus hydrolysate](https://pubmed.ncbi.nlm.nih.gov/30784272/)**
+- Product: Cooked fish meat; collagen hydrolysate | Date: 2019 | Relevance: High | Added: 2026-12-16
+- Finding: Study measured collagen in food portions: most dishes 0.2–2.5 g; tendon, skin-on eel and shark-tail dishes grouped at 7.6–13.3 g. For equal collagen quantities, exposure to most measured plasma peptides after cooked shark meat was about 30% of hydrolysate; not total amino-acid absorption or beef-tendon-specific data.
+- Tags: Absorption; natural food; hydrolysate; AUC
+
+**C206. [Japanese food collagen measurement study](https://www.jstage.jst.go.jp/article/eiyogakuzashi/70/2/70_2_120/_pdf/-char/en)**
+- Product: Natural foods | Date: 2012 | Relevance: Medium | Added: 2026-12-16
+- Finding: Measured sample concentrations per 100 g: beef tendon 4.98 g, chicken cartilage 4 g, pig offal 3.08 g, chicken meat 1.56 g, beef meat 0.75 g and grilled eel 5.53 g. Values are sample-specific; cooking and serving size vary.
+- Tags: Food composition; tendon; fish; collagen quantity
+
+**C207. [Bioactive peptide absorption from fish, bovine and porcine hydrolysates](https://pmc.ncbi.nlm.nih.gov/articles/PMC11325589/)**
+- Product: Fish, bovine and porcine hydrolysates | Date: 2024 | Relevance: High | Added: 2026-12-16
+- Finding: Crossover trial observed broadly similar free hydroxyproline uptake and differences in selected peptide exposure; one fish formulation had 2.3-fold Hyp-Gly exposure versus one low-molecular-weight bovine formulation. Does not show one source is universally safer.
+- Tags: Absorption; bovine; marine; peptide profiles
+
+**C208. [Gelatin versus hydrolyzed collagen in human studies](https://academic.oup.com/nutritionreviews/article/80/6/1497/6380930)**
+- Product: Gelatin; collagen peptides | Date: 2022 | Relevance: Medium | Added: 2026-12-16
+- Finding: Review notes comparable overall amino-acid exposure in some gelatin versus hydrolysate experiments; results vary by preparation. Clinical effects do not follow automatically from absorption data.
+- Tags: Food; gelatin; absorption; musculoskeletal
+
+**C209. [Enzymatic hydrolysis and post-meal amino-acid absorption](https://pmc.ncbi.nlm.nih.gov/articles/PMC6566347/)**
+- Product: Hydrolyzed collagen | Date: 2019 | Relevance: Medium | Added: 2026-12-16
+- Finding: Small randomized crossover trial comparing enzymatic vs nonenzymatic hydrolysis and placebo found different post-ingestion amino-acid availability. Does not demonstrate tendon or hormonal harms.
+- Tags: Processing; absorption
+
+**C210. [Food-derived peptides identified in human blood](https://pubmed.ncbi.nlm.nih.gov/16076145/)**
+- Product: Gelatin hydrolysates from animal tissues | Date: 2005 | Relevance: Medium | Added: 2026-12-16
+- Finding: Small human ingestion study detected Pro-Hyp and additional peptides in circulation after gelatin hydrolysates. Does not imply intact dietary collagen is deposited into joints.
+- Tags: Peptides; circulation
+
+**C211. [Hydrolysate sources compared in humans](https://pubmed.ncbi.nlm.nih.gov/17253720/)**
+- Product: Fish scale, fish skin, porcine skin hydrolysates | Date: 2007 | Relevance: Medium | Added: 2026-12-16
+- Finding: Small crossover comparison of circulating collagen-derived peptide profiles after ingestion of different sources.
+- Tags: Marine; porcine; absorption
+
+**C212. [Gelatin versus low-molecular-weight hydrolysate](https://www.sciencedirect.com/science/article/pii/S0308814621018756)**
+- Product: Gelatin; hydrolysate | Date: 2021 | Relevance: Medium | Added: 2026-12-16
+- Finding: Human study measured collagen-specific peptides after gelatin ingestion and compared low-molecular-weight hydrolysate. Different exposures do not establish clinical risk.
+- Tags: Gelatin; digestion
 
 **C030. [Nulty, Phelan & Erskine — middle-aged men, patellar tendon RCT](https://pmc.ncbi.nlm.nih.gov/articles/PMC11917387/)**
 - Product: Hydrolyzed collagen | Date: 2025 | Relevance: High
@@ -268,6 +586,36 @@ Sources were located via public web searches using brand names, collagen forms, 
 
 ### Clinical context
 
+**C196. [AAAAI — symptoms and diagnosis of food allergy](https://www.aaaai.org/conditions-treatments/allergies/food-allergy)**
+- Product: Food proteins | Date: Clinical reference | Relevance: Medium | Added: 2026-12-16
+- Finding: Recognized reactions include rash, swelling, nasal or respiratory symptoms and GI disturbance. True allergy is immune-mediated; persistent joint clicking is not a recognized typical food allergy sign.
+- Tags: Allergy; diagnosis; intolerance
+
+**C197. [FARE — food allergy questions](https://www.foodallergy.org/resources/common-questions)**
+- Product: Food allergens | Date: Clinical reference | Relevance: Medium | Added: 2026-12-16
+- Finding: Allergic symptoms can vary between people and exposures. This does not establish collagen causation for arbitrary symptoms.
+- Tags: Allergy; variability
+
+**C198. [CDC — alpha-gal syndrome symptoms](https://www.cdc.gov/alpha-gal-syndrome/signs-symptoms/)**
+- Product: Mammalian-derived products | Date: 2026 | Relevance: Medium | Added: 2026-12-16
+- Finding: CDC describes delayed reactions often 2–6 hours after exposure and variation between exposures. Alpha-gal is a separate carbohydrate allergen; not all bovine products cause reactions.
+- Tags: Alpha-gal; delayed allergy
+
+**C199. [CDC — products that may contain alpha-gal](https://www.cdc.gov/alpha-gal-syndrome/data-research/products-containing-alpha-gal/)**
+- Product: Mammalian-derived products | Date: 2026 | Relevance: Medium | Added: 2026-12-16
+- Finding: Some mammalian gelatin products may contain alpha-gal; actual individual and product risk varies.
+- Tags: Alpha-gal; gelatin
+
+**C200. [World Allergy Organization — food allergy cofactors](https://pmc.ncbi.nlm.nih.gov/articles/PMC12361610/)**
+- Product: Food allergens, exercise, alcohol, NSAIDs | Date: 2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Describes factors that can reduce an allergic reaction threshold or worsen severity, including exercise. Not evidence of a collagen-related chronic joint disorder.
+- Tags: Allergy; exercise; cofactors
+
+**C201. [Cleveland Clinic — allergic rhinitis](https://my.clevelandclinic.org/health/diseases/8622-allergic-rhinitis-hay-fever)**
+- Product: Pollen and other airborne allergens | Date: Clinical reference | Relevance: Low | Added: 2026-12-16
+- Finding: Differentiates allergic rhinitis from infection; muscle aches are more typical of infections than ordinary hay fever.
+- Tags: Allergy; myalgia; differential
+
 **C047. [Knee crepitus systematic review (103 studies)](https://pubmed.ncbi.nlm.nih.gov/39375004/)**
 - Product: Not supplement-specific | Date: 2025 | Relevance: High
 - Finding: Knee crepitus occurs in pain-free people as well as OA; estimates very low certainty. Cannot infer whole-body prevalence or cause from noise.
@@ -310,6 +658,26 @@ Sources were located via public web searches using brand names, collagen forms, 
 
 ### Safety reference
 
+**C202. [Cleveland Clinic — collagen peptides](https://health.clevelandclinic.org/what-do-collagen-peptides-do)**
+- Product: Collagen peptides | Date: 2026 | Relevance: Medium | Added: 2026-12-16
+- Finding: General review notes digestive symptoms can occur and emphasizes variable evidence and appropriate selection for food allergies.
+- Tags: Safety; digestive
+
+**C203. [ConsumerLab — collagen side effects](https://www.consumerlab.com/answers/side-effects-from-collagen-supplements-collagen-peptides-hydrolysate/collagen-side-effects/)**
+- Product: Hydrolyzed collagen and related ingredients | Date: Safety reference | Relevance: Medium | Added: 2026-12-16
+- Finding: General tolerability and evidence overview, not individual patient reports; some content may require subscription.
+- Tags: Side effects; safety
+
+**C204. [Vital Proteins — unflavored product label](https://www.vitalproteins.com/collections/collagen/products/vp-collagen-peptides)**
+- Product: Bovine-hide collagen peptides | Date: Product information | Relevance: Medium | Added: 2026-12-16
+- Finding: Manufacturer describes bovine source and 20 g serving. Exact labels and lots may change; source and formula should be documented separately.
+- Tags: Bovine; label; formulation
+
+**C213. [Harvard Nutrition Source — collagen in food and supplements](https://nutritionsource.hsph.harvard.edu/collagen/)**
+- Product: Natural foods and supplements | Date: Reference | Relevance: Medium | Added: 2026-12-16
+- Finding: Collagen occurs in connective tissue, tough meat cuts, skin and bones of fish; dietary collagen is digested. Natural foods and powders are not automatically equivalent clinically.
+- Tags: Food; nutrition; digestion
+
 **C055. [MedlinePlus — Collagen peptides](https://www.medlineplus.gov/druginfo/natural/1606.html)**
 - Product: Various | Date: Reference | Relevance: Medium
 - Finding: Describes limited duration/dose safety evidence and rare side effects; not evidence that every product/dose is risk-free.
@@ -342,6 +710,61 @@ Sources were located via public web searches using brand names, collagen forms, 
 
 ### Reporting & surveillance
 
+**C177. [openFDA — Vital Proteins Collagen Peptides, individual records](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22VITAL%20PROTEINS%20COLLAGEN%20PEPTIDES%22)**
+- Product: Vital Proteins | Date: 2019–2025 | Relevance: High | Added: 2026-12-16
+- Finding: Exact-name API query returned five records, four listing Vital Proteins as suspect and one only as concomitant. 2019-CFS-000201: muscle spasms, muscle weakness, myalgia, pain, peripheral neuropathy, paresthesia, headache, nausea, diarrhea and abdominal discomfort. 2022-CFS-005154: weakness, headache, lethargy, vomiting; another supplement listed as concomitant. 2022-CFS-004838: palpitations. 2022-CFS-011243: headache. 2025-CFS-010779: anxiety and dyspepsia, but Qualia NAD+ was the suspect and collagen concomitant only; exclude from suspect counts. These are unverified submissions, not confirmed reactions or incidence.
+- Tags: FDA; case IDs; myalgia; muscle spasms; muscular weakness; neurologic; palpitations
+
+**C178. [openFDA — generic Collagen Peptides, exact name](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22COLLAGEN%20PEPTIDES%22)**
+- Product: Generic collagen peptides | Date: 2020–2026 | Relevance: High | Added: 2026-12-16
+- Finding: Five records returned, three suspect-product reports. 2020-CFS-002421 includes arthralgia, muscle fatigue, general fatigue, dizziness, migraine, pain, cardiac symptoms, pigmentation and speech changes. 2025-CFS-002861 includes liver injury, hepatitis and pain with curcumin also listed as suspect. 2026-CFS-000893 lists a malignancy without verified causation. Two others list collagen only as concomitant (another suspect product), so exclude from collagen suspect counts.
+- Tags: FDA; arthralgia; fatigue; liver injury; reported conditions; no causal claim
+
+**C179. [openFDA — Live Conscious Collagen Peptides](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22LIVE%20CONSCIOUS%20COLLAGEN%20PEPTIDES%22)**
+- Product: Live Conscious | Date: 2023–2025 | Relevance: Medium | Added: 2026-12-16
+- Finding: Four suspect reports: 2025-CFS-013847 (intestinal obstruction); 2023-CFS-003948 (hypersensitivity); 2025-CFS-016863 (discomfort, hypersensitivity, hypertension, palpitations); 2024-CFS-004529 (kidney disease, kidney stones, renal cyst). No verification or inference about causal mechanisms.
+- Tags: FDA; allergy; cardiac; intestinal; kidney
+
+**C180. [openFDA — Nutra Champs Collagen Peptides](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22NUTRA%20CHAMPS%20COLLAGEN%20PEPTIDES%22)**
+- Product: Nutra Champs | Date: 2020 | Relevance: Medium | Added: 2026-12-16
+- Finding: Three suspect reports: 2020-CFS-002729 (nausea/vomiting), 2020-CFS-002778 and 2020-CFS-001413 (diarrhea). Some concomitant supplements were listed.
+- Tags: FDA; GI
+
+**C181. [openFDA — Bulletproof Collagen Protein](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22BULLETPROOF%20COLLAGEN%20PROTEIN%22)**
+- Product: Bulletproof | Date: 2019 | Relevance: Medium | Added: 2026-12-16
+- Finding: 2019-CFS-000443 lists hypersensitivity; 2019-CFS-000417 lists hypersensitivity with eye and mouth swelling. Both list product as suspect; reports are unverified.
+- Tags: FDA; hypersensitivity; swelling
+
+**C182. [openFDA — Puritan's Pride Hydrolyzed Collagen Caplets](https://api.fda.gov/food/event.json?limit=100&search=products.name_brand.exact%3A%22PURITAN'S%20PRIDE%20HYDROLYZED%20COLLAGEN%20CAPLETS%22)**
+- Product: Puritan's Pride | Date: 2012 onward | Relevance: Medium | Added: 2026-12-16
+- Finding: Raw query includes caplet choking, swallowing difficulty and foreign-body events, and reports naming multiple suspect supplements. Physical tablet-related events must be separated from oral peptide pharmacology. Not all records have been individually abstracted.
+- Tags: FDA; choking; tablets; multiple products
+
+**C183. [Supplement Record — collagen-associated FDA report summary](https://supplementrecord.com/ingredient/collagen/)**
+- Product: Collagen-named suspect dietary supplements; combination products included | Date: 2006–2026-06 | Relevance: High | Added: 2026-12-16
+- Finding: Third-party index of FDA CAERS listed 303 reports naming a suspect supplement with collagen in the name, April 2006 through June 30, 2026. Includes blends and other formulations; not an exclusive collagen-peptide population. The count does not measure incidence, risk, causality or unique people across other sources.
+- Tags: FDA; surveillance; aggregate; 303 reports; third-party analysis
+
+**C184. [FDA — Human Foods Complaint System (HFCS)](https://www.fda.gov/food/compliance-enforcement-food/human-foods-complaint-system-hfcs)**
+- Product: Dietary supplements | Date: 2026 | Relevance: High | Added: 2026-12-16
+- Finding: FDA explains the public complaint and adverse-event extracts, MedDRA symptom coding, and limits of attributing events to products.
+- Tags: FDA; primary data; aggregate; reporting
+
+**C185. [FDA — adverse-event reporting fact sheet](https://www.fda.gov/media/158339/download)**
+- Product: Dietary supplements | Date: 2022 | Relevance: Medium | Added: 2026-12-16
+- Finding: General guide to adverse-event reporting, including fatigue, rash, GI, cognitive and musculoskeletal changes. This is not a collagen-specific list.
+- Tags: FDA; reporting; adverse event definition
+
+**C186. [Health Canada — Canada Vigilance adverse reaction database](https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database.html)**
+- Product: Health products | Date: Database | Relevance: Medium | Added: 2026-12-16
+- Finding: Public surveillance database for suspected reactions. Product-specific collagen records not extracted in this update.
+- Tags: Canada; surveillance; follow-up
+
+**C187. [FDA public data download documentation](https://www.fda.gov/media/97035/download)**
+- Product: Food and supplements | Date: 2026-11 | Relevance: Medium | Added: 2026-12-16
+- Finding: Explains public extract fields and limits, including case report IDs, suspect products and coding. Reported outcomes are not FDA causal findings.
+- Tags: FDA; raw data; method
+
 **C061. [FDA — How to report a problem with dietary supplements](https://www.fda.gov/food/dietary-supplements/how-report-problem-dietary-supplements)**
 - Product: All supplements | Date: Reference | Relevance: High
 - Finding: FDA explicitly includes severe joint or muscle pain among potentially serious supplement reactions. A suspected reaction may be reported without proof.
@@ -368,6 +791,31 @@ Sources were located via public web searches using brand names, collagen forms, 
 - Tags: Unverified signal; not a confirmed count
 
 ### Review directories
+
+**C214. [WebMD — collagen peptides user reviews](https://reviews.webmd.com/vitamins-supplements/ingredientreview-1606-collagen-peptides)**
+- Product: Various | Date: Review directory | Relevance: Low | Added: 2026-12-16
+- Finding: Dynamic review directory includes both positive and negative experiences; reviews may overlap with filtered pages.
+- Tags: Reviews; duplicate caution
+
+**C215. [iHerb — Super Nutrition collagen peptides reviews](https://www.iherb.com/r/super-nutrition-collagen-peptides-unflavored-9-88-oz-280-g/130331)**
+- Product: Super Nutrition collagen peptides | Date: Review directory | Relevance: Low | Added: 2026-12-16
+- Finding: Review directory found during broad search; accessible excerpts mostly favorable. No verified negative report claimed here.
+- Tags: Retail; discovery
+
+**C216. [TikTok Shop — collagen powder search](https://shop.tiktok.com/us/k/collagen-powder-bloating)**
+- Product: Various | Date: Search page | Relevance: Unverified | Added: 2026-12-16
+- Finding: Shopping index only, not a verified adverse-event report. TikTok posts/comments were not exhaustively accessible.
+- Tags: Social media; search lead
+
+**C217. [YouTube — two-year collagen experience and literature overview](https://www.youtube.com/watch?v=bdGO6Khl2-M)**
+- Product: Various collagen peptides | Date: 2026-09 | Relevance: Low | Added: 2026-12-16
+- Finding: Discussion includes a safety section; no verified individual negative event abstracted from the accessible description.
+- Tags: YouTube; education
+
+**C218. [YouTube — Vital Proteins two-year experience](https://www.youtube.com/watch?v=UN6MIFq8LF0)**
+- Product: Vital Proteins; others | Date: 2023 | Relevance: Low | Added: 2026-12-16
+- Finding: Video description includes side effect discussion; individual comments were not comprehensively reviewed. Affiliate-commercial context.
+- Tags: YouTube; discussion
 
 **C066. [Walmart — unflavored 20 oz reviews](https://www.walmart.com/reviews/product/350254837)**
 - Product: Vital Proteins | Date: Review index | Relevance: Medium
@@ -450,6 +898,391 @@ Sources were located via public web searches using brand names, collagen forms, 
 - Tags: Product identity
 
 ### Search leads
+
+**C222. [Singletrack World — expanded sports/community search](https://www.google.com/search?q=site%3Asingletrackworld.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Singletrack World
+
+**C223. [fitness30plus — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Ffitness30plus%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; fitness30plus
+
+**C224. [AnabolicMinds — expanded sports/community search](https://www.google.com/search?q=site%3Aanabolicminds.com%2Fcommunity%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; AnabolicMinds
+
+**C225. [LetsRun — expanded sports/community search](https://www.google.com/search?q=site%3Aletsrun.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; LetsRun
+
+**C226. [Mountain Project — expanded sports/community search](https://www.google.com/search?q=site%3Amountainproject.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Mountain Project
+
+**C227. [Slowtwitch — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.slowtwitch.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Slowtwitch
+
+**C228. [Barbell Medicine — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.barbellmedicine.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Barbell Medicine
+
+**C229. [T Nation — expanded sports/community search](https://www.google.com/search?q=site%3At-nation.com%2Ft%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; T Nation
+
+**C230. [EliteFitness — expanded sports/community search](https://www.google.com/search?q=site%3Aelitefitness.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; EliteFitness
+
+**C231. [MyFitnessPal — expanded sports/community search](https://www.google.com/search?q=site%3Acommunity.myfitnesspal.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; MyFitnessPal
+
+**C232. [GYM — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FGYM%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; GYM
+
+**C233. [workout — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fworkout%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. This community yielded suspected adverse reports; see the corresponding individual threads. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; workout
+
+**C234. [naturalbodybuilding — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fnaturalbodybuilding%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; naturalbodybuilding
+
+**C235. [Fitness — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FFitness%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Fitness
+
+**C236. [CrossFit — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fcrossfit%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; CrossFit
+
+**C237. [StrongerByScience — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FStrongerByScience%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; StrongerByScience
+
+**C238. [PetiteFitness — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FPetiteFitness%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; PetiteFitness
+
+**C239. [Bodybuilding.nl — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.bodybuilding.nl%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Bodybuilding.nl
+
+**C240. [running — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Frunning%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; running
+
+**C241. [AdvancedRunning — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FAdvancedRunning%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; AdvancedRunning
+
+**C242. [Marathon_Training — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FMarathon_Training%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Marathon_Training
+
+**C243. [Ultramarathon — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FUltramarathon%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Ultramarathon
+
+**C244. [beginnerrunning — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fbeginnerrunning%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; beginnerrunning
+
+**C245. [RunningAHEAD — expanded sports/community search](https://www.google.com/search?q=site%3Arunningahead.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; RunningAHEAD
+
+**C246. [Boards.ie — expanded sports/community search](https://www.google.com/search?q=site%3Aboards.ie%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Boards.ie
+
+**C247. [Runner's World Germany — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.runnersworld.de%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Runner's World Germany
+
+**C248. [TrainerRoad — expanded sports/community search](https://www.google.com/search?q=site%3Atrainerroad.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; TrainerRoad
+
+**C249. [Bike Forums — expanded sports/community search](https://www.google.com/search?q=site%3Abikeforums.net%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Bike Forums
+
+**C250. [CyclingForums — expanded sports/community search](https://www.google.com/search?q=site%3Acyclingforums.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; CyclingForums
+
+**C251. [triathlon — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Ftriathlon%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; triathlon
+
+**C252. [Rowing — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FRowing%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Rowing
+
+**C253. [ForoMTB — expanded sports/community search](https://www.google.com/search?q=site%3Aforomtb.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; ForoMTB
+
+**C254. [SkiTalk — expanded sports/community search](https://www.google.com/search?q=site%3Askitalk.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; SkiTalk
+
+**C255. [climbharder — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fclimbharder%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; climbharder
+
+**C256. [bjj — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fbjj%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; bjj
+
+**C257. [jiujitsu — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fjiujitsu%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; jiujitsu
+
+**C258. [BJJWomen — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FBJJWomen%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; BJJWomen
+
+**C259. [GolfWRX — expanded sports/community search](https://www.google.com/search?q=site%3Aforums.golfwrx.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; GolfWRX
+
+**C260. [veganfitness — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fveganfitness%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; veganfitness
+
+**C261. [Supplements — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FSupplements%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. This community yielded suspected adverse reports; see the corresponding individual threads. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Supplements
+
+**C262. [Biohackers — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FBiohackers%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. This community yielded suspected adverse reports; see the corresponding individual threads. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Biohackers
+
+**C263. [nutrition — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fnutrition%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; nutrition
+
+**C264. [PlantarFasciitis — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FPlantarFasciitis%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; PlantarFasciitis
+
+**C265. [AchillesRupture — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FAchillesRupture%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; AchillesRupture
+
+**C266. [Whirlpool — expanded sports/community search](https://www.google.com/search?q=site%3Aforums.whirlpool.net.au%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Whirlpool
+
+**C267. [Starting Strength — expanded sports/community search](https://www.google.com/search?q=site%3Astartingstrength.com%2Fresources%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; Starting Strength
+
+**C268. [Exodus Strength — expanded sports/community search](https://www.google.com/search?q=site%3Aexodus-strength.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Exodus Strength
+
+**C269. [Bodybuilding.com — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.bodybuilding.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Bodybuilding.com
+
+**C270. [Muscle Talks — expanded sports/community search](https://www.google.com/search?q=site%3Amuscletalks.com%2Fforum%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Muscle Talks
+
+**C271. [UKClimbing — expanded sports/community search](https://www.google.com/search?q=site%3Aukclimbing.com%2Fforums%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; UKClimbing
+
+**C272. [MTBR — expanded sports/community search](https://www.google.com/search?q=site%3Amtbr.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; MTBR
+
+**C273. [Weight Weenies — expanded sports/community search](https://www.google.com/search?q=site%3Aweightweenies.starbike.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Weight Weenies
+
+**C274. [Talk Tennis — expanded sports/community search](https://www.google.com/search?q=site%3Att.tennis-warehouse.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Talk Tennis
+
+**C275. [MyGolfSpy — expanded sports/community search](https://www.google.com/search?q=site%3Aforum.mygolfspy.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; MyGolfSpy
+
+**C276. [weightlifting — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fweightlifting%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; weightlifting
+
+**C277. [powerlifting — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fpowerlifting%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; powerlifting
+
+**C278. [Strongman — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FStrongman%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; Strongman
+
+**C279. [bodyweightfitness — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fbodyweightfitness%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search. Related symptom or supplement discussions were found, but no clear adverse collagen timeline was established for the comparison case. Query itself is not a report.
+- Tags: Discovery; exercise; supplement; bodyweightfitness
+
+**C280. [kettlebell — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fkettlebell%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; kettlebell
+
+**C281. [GripTraining — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2FGripTraining%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; GripTraining
+
+**C282. [weightroom — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fweightroom%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; weightroom
+
+**C283. [physicaltherapy — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Fphysicaltherapy%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; physicaltherapy
+
+**C284. [trailrunning — expanded sports/community search](https://www.google.com/search?q=site%3Areddit.com%2Fr%2Ftrailrunning%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable search for any reported adverse experience. No sufficiently clear matching adverse report was identified in the accessible targeted results; not an exhaustive negative finding.
+- Tags: Discovery; exercise; supplement; trailrunning
+
+**C285. [X / Twitter — broad adverse-experience search](https://www.google.com/search?q=site%3Ax.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Public posts or comment coverage was limited; no verified adverse case claimed by this query.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C286. [Twitter legacy index — broad adverse-experience search](https://www.google.com/search?q=site%3Atwitter.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Public posts or comment coverage was limited; no verified adverse case claimed by this query.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C287. [Instagram — broad adverse-experience search](https://www.google.com/search?q=site%3Ainstagram.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Public posts or comment coverage was limited; no verified adverse case claimed by this query.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C288. [TikTok — broad adverse-experience search](https://www.google.com/search?q=site%3Atiktok.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Direct index access restricted in this search.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C289. [Facebook — broad adverse-experience search](https://www.google.com/search?q=site%3Afacebook.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Direct index access restricted in this search.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C290. [Threads — broad adverse-experience search](https://www.google.com/search?q=site%3Athreads.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Public posts or comment coverage was limited; no verified adverse case claimed by this query.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C291. [YouTube — broad adverse-experience search](https://www.google.com/search?q=site%3Ayoutube.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Public posts or comment coverage was limited; no verified adverse case claimed by this query.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C292. [Amazon — broad adverse-experience search](https://www.google.com/search?q=site%3Aamazon.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Direct index access restricted in this search.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C293. [Costco — broad adverse-experience search](https://www.google.com/search?q=site%3Acostco.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C294. [Trustpilot — broad adverse-experience search](https://www.google.com/search?q=site%3Atrustpilot.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C295. [Walmart — broad adverse-experience search](https://www.google.com/search?q=site%3Awalmart.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C296. [Target — broad adverse-experience search](https://www.google.com/search?q=site%3Atarget.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C297. [iHerb — broad adverse-experience search](https://www.google.com/search?q=site%3Aiherb.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
+
+**C298. [Vitacost — broad adverse-experience search](https://www.google.com/search?q=site%3Avitacost.com%20(%22collagen%20peptides%22%20OR%20%22collagen%20powder%22%20OR%20%22collagen%20hydrolysate%22)%20(%22side%20effects%22%20OR%20adverse%20OR%20%22made%20me%22%20OR%20stopped%20OR%20pain%20OR%20rash%20OR%20bloating%20OR%20anxiety))**
+- Product: Any oral collagen | Date: Search on demand | Relevance: Unverified | Added: 2026-12-16
+- Finding: Generated repeatable broad search across negative health symptoms. Review coverage is partial; individual findings appear separately where available.
+- Tags: Discovery; social media or retail; broad adverse events
 
 **C082. [Amazon — targeted search](https://www.google.com/search?q=site%3Aamazon.com+%28%22collagen+peptides%22+OR+%22Vital+Proteins%22%29+%28%22joint+pain%22+OR+%22joint+stiffness%22+OR+clicking+OR+crepitus+OR+tendinopathy%29+%28%22worse%22+OR+%22stopped%22+OR+%22side+effect%22+OR+adverse%29)**
 - Product: Any; prioritize Vital Proteins | Date: Search on demand | Relevance: Unverified
