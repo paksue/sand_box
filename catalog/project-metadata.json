@@ -632,6 +632,20 @@
       ],
       "glyph": "◉",
       "theme": "forest"
+    },
+    "collagen-research-directory": {
+      "title": "Collagen Adverse Experience Research Directory",
+      "description": "Searchable public evidence archive covering collagen supplements, joint symptoms, tendon studies, consumer reports and safety resources.",
+      "category": "research",
+      "tags": [
+        "collagen",
+        "supplements",
+        "tendons",
+        "research",
+        "safety"
+      ],
+      "glyph": "🔎",
+      "theme": "mint"
     }
   }
 }
