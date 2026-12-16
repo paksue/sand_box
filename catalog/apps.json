@@ -84,6 +84,27 @@
       "updatedAt": "2026-10-27T20:31:38-04:00"
     },
     {
+      "id": "collagen-research-directory",
+      "title": "Collagen Adverse Experience Research Directory",
+      "description": "Searchable public evidence archive covering collagen supplements, joint symptoms, tendon studies, consumer reports and safety resources.",
+      "category": "research",
+      "tags": [
+        "collagen",
+        "supplements",
+        "tendons",
+        "research",
+        "safety"
+      ],
+      "glyph": "🔎",
+      "theme": "mint",
+      "featured": false,
+      "url": "https://paksue.github.io/sand_box/collagen-research-directory/",
+      "source": "https://github.com/paksue/sand_box/tree/main/collagen-research-directory",
+      "kind": "app",
+      "variants": [],
+      "updatedAt": "2026-12-15T20:53:05-05:00"
+    },
+    {
       "id": "dnd-miniature-web-poc",
       "title": "D&D Miniature Studio",
       "description": "Web-based tabletop miniature proof of concept.",
@@ -167,7 +188,7 @@
       "source": "https://github.com/paksue/sand_box/tree/main/foot-movement-atlas",
       "kind": "app",
       "variants": [],
-      "updatedAt": "2026-11-05T07:39:00-05:00"
+      "updatedAt": "2026-12-14T15:02:35-05:00"
     },
     {
       "id": "frontier-journey",
